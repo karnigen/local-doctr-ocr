@@ -1,0 +1,20 @@
+[project]
+name = "doctr-test"
+version = "0.1.0"
+description = "Local docTR OCR experiment"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "python-doctr[torch]==0.11.0",
+    "torch==2.6.0",
+    "torchvision==0.21.0",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu118"
+url = "https://download.pytorch.org/whl/cu118"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu118" }
+torchvision = { index = "pytorch-cu118" }

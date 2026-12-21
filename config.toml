@@ -1,0 +1,7 @@
+device = "cuda"
+cache_dir = ".cache"
+recognition_batch_size = 16
+
+[models]
+detection = "Filiphw/doctr-db-resnet50-detection-v1"
+recognition = "Felix92/doctr-torch-parseq-multilingual-v1"
